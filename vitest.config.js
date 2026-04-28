@@ -5,6 +5,7 @@ export default defineConfig({
         environment: 'node',
         include: ['tests/**/*.test.js'],
         fileParallelism: false,
+        setupFiles: ['tests/setup.js'],
         // Increase timeouts for MongoDB setup
         testTimeout: 60000, // 60 seconds for each test
         hookTimeout: 60000, // 60 seconds for hooks (beforeAll, afterAll)

@@ -1,8 +1,11 @@
 import { beforeAll, afterAll } from 'vitest';
+import dotenv from 'dotenv';
 import mongoose from 'mongoose';
 import { MongoMemoryServer } from 'mongodb-memory-server';
 import Question from '../src/models/Question.js';
 import Answer from '../src/models/Answer.js';
+
+dotenv.config();
 
 let mongoServer;
 
